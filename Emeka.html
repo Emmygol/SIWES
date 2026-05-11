@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Registration — Emekatech Institute</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="Emeka.css">
+</head>
+<body>
+
+<!-- Header -->
+  <header class="page-header">
+    <div class="logo-badge">
+      <div class="logo-dot">⚡</div>
+     <span class="logo-name">Emeka tech institute</span>
+    </div>
+    <h1>Student <span>Registration</span></h1>
+    <p class="subtitle">Join thousands of learners building tomorrow's technology today.</p>
+  </header>
+<form action="">
+  
+<!-- Form -->
+  <!-- 1. Personal Information -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">👤</div>
+      <span class="section-title">Personal Information</span>
+      <span class="section-num">01 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="row">
+        <div class="field">
+          <label for="fullname">Full Name <span class="req">*</span></label>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g. favour Emeka" required />
+        </div>
+        <div class="field">
+          <label for="email">Email Address <span class="req">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="phone">Phone Number <span class="req">*</span></label>
+          <input type="tel" id="telphone" name="phone" placeholder="+234 800 000 0000" required />
+        </div>
+        <div class="field">
+          <label for="dob">Date of Birth <span class="req">*</span></label>
+          <input type="date" id="dob" name="dob" required />
+        </div>
+      </div>
+      <div class="field">
+        <label>Gender <span class="req">*</span></label>
+        <div class="radio-group">
+          <div class="radio-pill">
+            <input type="radio" id="gm" name="gender" value="male" required />
+            <label for="gm">Male</label>
+          </div>
+          <div class="radio-pill">
+            <input type="radio" id="gf" name="gender" value="female" />
+            <label for="gf">Female</label>
+          </div>
+          <div class="radio-pill">
+            <input type="radio" id="gn" name="gender" value="prefer_not" />
+            <label for="gn">Prefer not to say</label>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+  <!-- 2. Address -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📍</div>
+      <span class="section-title">Address</span>
+      <span class="section-num">02 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="field">
+        <label for="address">Home Address <span class="req">*</span></label>
+        <input type="text" id="address" name="address" placeholder="Street address, house number..." required />
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="city">City <span class="req">*</span></label>
+          <input type="text" id="city" name="city" placeholder="Your city" required />
+        </div>
+        <div class="field">
+          <label for="state">State <span class="req">*</span></label>
+          <select id="state" name="state" required>
+            <option value="" selected>Select a state</option>
+            <option value="lagos">Lagos</option>
+            <option value="abuja">Abuja</option>
+            <option value="kano">Kano</option>
+            <option value="rivers">Rivers</option>
+            <option value="kaduna">Kaduna</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 3. Course Selection -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🎓</div>
+      <span class="section-title">Course Selection</span>
+      <span class="section-num">03 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="field">
+        <label for="course">Choose Your Course <span class="req">*</span></label>
+        <select id="course" name="course" required>
+          <option value="" disabled selected>Select a course</option>
+          <option value="web_dev">Web Development</option>
+          <option value="graphic">Graphic Design</option>
+          <option value="cyber">Cyber Security</option>
+          <option value="data">Data Analysis</option>
+          <option value="uiux">UI/UX Design</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Skills -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🛠</div>
+      <span class="section-title">Existing Skills</span>
+      <span class="section-num">04 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="field">
+        <label>Select all that apply</label>
+        <div class="checkbox-grid">
+          <div class="check-card">
+            <input type="checkbox" id="s_html" name="skills" value="html" />
+            <label for="s_html"><span class="box"></span>HTML</label>
+          </div>
+          <div class="check-card">
+            <input type="checkbox" id="s_css" name="skills" value="css" />
+            <label for="s_css"><span class="box"></span>CSS</label>
+          </div>
+          <div class="check-card">
+            <input type="checkbox" id="s_js" name="skills" value="javascript" />
+            <label for="s_js"><span class="box"></span>JavaScript</label>
+          </div>
+          <div class="check-card">
+            <input type="checkbox" id="s_react" name="skills" value="react" />
+            <label for="s_react"><span class="box"></span>React</label>
+          </div>
+          <div class="check-card">
+            <input type="checkbox" id="s_ps" name="skills" value="photoshop" />
+            <label for="s_ps"><span class="box"></span>Photoshop</label>
+          </div>
+          <div class="check-card">
+            <input type="checkbox" id="s_none" name="skills" value="none" />
+            <label for="s_none"><span class="box"></span>None</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 5. File Upload -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📎</div>
+      <span class="section-title">File Upload</span>
+      <span class="section-num">05 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="row">
+        <div class="field">
+          <label>Passport Photograph <span class="req">*</span></label>
+          <div class="upload-zone">
+            <input type="file" name="passport" accept="image/*" required />
+            <div class="upload-icon">🖼️</div>
+            <div class="upload-label-main"><span>Click to upload</span> or drag & drop</div>
+            <div class="upload-label-sub">JPG, PNG · Max 5MB</div>
+          </div>
+        </div>
+        <div class="field">
+          <label>Resume / CV <span class="req">*</span></label>
+          <div class="upload-zone">
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" required />
+            <div class="upload-icon">📄</div>
+            <div class="upload-label-main"><span>Click to upload</span> or drag & drop</div>
+            <div class="upload-label-sub">PDF, DOC, DOCX · Max 5MB</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 6. Account Information -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔐</div>
+      <span class="section-title">Account Information</span>
+      <span class="section-num">06 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="field">
+        <label for="username">Username <span class="req">*</span></label>
+        <input type="text" id="username" name="username" placeholder="Choose a unique username" required />
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="password">Password <span class="req">*</span></label>
+          <input type="password" id="password" name="password" placeholder="Min. 8 characters" required />
+          <span class="pw-hint">Use letters, numbers, and symbols for a stronger password.</span>
+        </div>
+        <div class="field">
+          <label for="confirm_pw">Confirm Password <span class="req">*</span></label>
+          <input type="password" id="confirm_pw" name="confirm_password" placeholder="Re-enter password" required />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Additional Information -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">💬</div>
+      <span class="section-title">Additional Information</span>
+      <span class="section-num">07 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="field">
+        <label for="motivation">Why do you want to join this training? <span class="req">*</span></label>
+        <textarea id="motivation" name="motivation" placeholder="Tell us about your goals and what you hope to achieve from this programme..." required></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. Terms & Conditions -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <span class="section-title">Terms &amp; Conditions</span>
+      <span class="section-num">08 / 08</span>
+    </div>
+    <div class="section-body">
+      <div class="terms-row">
+        <input type="checkbox" id="terms" name="terms" required />
+        <div class="terms-text">
+          I have read and agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a> of Emekatech Institute. I confirm that all information provided is accurate and complete.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. Buttons -->
+   <div>
+   <input type="reset" value="reset" name="btn">
+   <input type="submit" value="submit" name="btn">
+   </div>
+</form>
+</body>
+</html>
